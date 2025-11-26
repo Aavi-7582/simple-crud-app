@@ -1,7 +1,8 @@
 🛒 **Simple CRUD API – Node.js, Express, MongoDB**
 
 A simple and clean CRUD API built using Node.js, Express.js, and MongoDB.
-This project implements a full backend for managing Products, including creating, reading, updating, and deleting product entries from a MongoDB database.
+This project implements a full backend for managing Products, including creating,
+reading, updating, and deleting product entries from a MongoDB database.
 
 This is a great starter backend project showcasing:
 
@@ -10,7 +11,7 @@ MVC folder structure
 MongoDB + Mongoose
 Best practices in API design
 
-📌** Features**
+📌**Features**
 
 ✔️ Create new products
 ✔️ Read all products
