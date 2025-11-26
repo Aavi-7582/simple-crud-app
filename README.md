@@ -1,4 +1,4 @@
-🛒 Simple CRUD API – Node.js, Express, MongoDB
+🛒 **Simple CRUD API – Node.js, Express, MongoDB**
 
 A simple and clean CRUD API built using Node.js, Express.js, and MongoDB.
 This project implements a full backend for managing Products, including creating, reading, updating, and deleting product entries from a MongoDB database.
@@ -10,7 +10,7 @@ MVC folder structure
 MongoDB + Mongoose
 Best practices in API design
 
-📌 Features
+📌** Features**
 
 ✔️ Create new products
 ✔️ Read all products
@@ -27,7 +27,9 @@ Node.js	JavaScript runtime
 Express.js	Backend framework
 MongoDB	NoSQL database
 Mongoose	ODM for MongoDB
-Postman / Thunder Client	API testing
+Postman	API testing
+
+
 📁 Folder Structure
 SIMPLE-CRUD-APP/
 │
@@ -45,7 +47,8 @@ SIMPLE-CRUD-APP/
 ├── .gitignore
 └── README.md
 
-🚀 Installation & Setup
+
+🚀 **Installation & Setup**
 1️⃣ Clone the repository
 git clone https://github.com/<your-username>/simple-crud-app.git
 
@@ -57,20 +60,18 @@ npm install
 
 4️⃣ Create a .env file
 MONGO_URI=your_mongodb_connection_string
-PORT=3000
+PORT=8000
 
 5️⃣ Start the server
-npm start
+npm run dev
 
 
 Server will run at:
-
 👉 http://localhost:8000
 
-📡 API Endpoints
+📡** API Endpoints**
 ➤ Create Product
 POST /api/products
-
 
 Body:
 
@@ -101,7 +102,7 @@ DELETE /api/products/:id
   "createdAt": "2024-01-12T10:51:32.123Z"
 }
 
-⭐ Future Enhancements
+⭐ **Future Enhancements**
 
 Add product validation (Joi / Zod)
 Add search + pagination
